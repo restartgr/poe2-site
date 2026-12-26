@@ -14,11 +14,13 @@
 <header class="top"><a class="brand" href="./">流放指南</a><nav class="tabs" aria-label="頁面"><a href="./">首頁</a><a href="regex.html">正則</a><a href="tool.html" aria-current="true">流放助手</a></nav><form action="./" role="search"><input name="q" type="search" placeholder="搜正則和小工具：祭祀、炸墳、改價…" aria-label="搜全站"></form><nav class="lang" aria-label="語言"><a href="tool.html" data-lang="hant" lang="zh-Hant" aria-current="true">繁中</a><a href="hans/tool.html" data-lang="hans" lang="zh-Hans">簡中</a></nav></header>
 <div class="layout plain"><main class="prose"><h1>流放助手（Windows 小工具）</h1><p><strong>炸墳</strong>　看大炸墳島的遺物時，自動識別「符形組合」列表，標出皇冠符文，並給出整島的引爆順序。只截屏識別，不讀內存。</p>
 <p><strong>改價</strong>　商人頁降價用：鼠標停在商品上顯示新價，點開後填入，回車由你自己按。會模擬按鍵，使用前請看<a href="reprice.html">說明和風險</a>。</p>
+<p><strong>倒貨記價</strong>　在通貨交換所換貨時，自動讀出貨名和市場比率，算出用哪種通貨買、換成哪種通貨賣差價最多。只截屏識別，不按鍵。匯率每小時自動更新，也可以自己改。</p>
 <p><strong>傳言速查</strong>　雙擊托盤圖示打開，搜傳言就知道是什麼島，還能勾選數炸墳島。</p>
 <p><strong>安裝</strong>　從<a href="https://github.com/restartgr/poe2-sailing/releases/latest">公開發布頁</a>下載 zip，解壓到固定文件夾，雙擊 <code>Liufang.exe</code>。以後自動更新。</p>
 <p><strong>要求</strong>　國際服繁體中文客戶端，3840×2160，建議無邊框窗口，64 位 Windows 10 1703 以上或 Windows 11。其他分辨率暫不支持。</p>
 <p><strong>炸墳用法</strong>　按 F6 打開識別，走到遺物旁邊打開列表，停約一秒等提示出現，再去下一塊。看到帶冠的遺物後，右邊會一直掛著整島引爆順序：金色先炸，藍色最後炸，每張卡片配當時的小地圖。</p>
-<div class="table" tabindex="0"><table><thead><tr><th>按鍵</th><th>作用</th></tr></thead><tbody><tr><td>F6</td><td>開關炸墳識別，30 秒沒掃到列表會自動關</td></tr><tr><td>面板上點 ×</td><td>刪除重複或記錯的某一塊</td></tr><tr><td>面板上點「關閉」</td><td>這個島炸完了：清空記錄、收起面板、關掉識別</td></tr><tr><td>面板上點兩次「清空」</td><td>只清空記錄，識別繼續開著</td></tr><tr><td>F7</td><td>撤銷最近一條</td></tr><tr><td>F3</td><td>商人頁：開關自動算價</td></tr><tr><td>F4 或 Ctrl+V</td><td>商人頁：點開價格框後填入新價</td></tr></tbody></table></div>
+<p><strong>倒貨用法</strong>　右鍵托盤圖示選「倒貨記價…」，按 F11 框住「市場比率」和下面兩個貨名。之後換貨時停一下就會記下：貨放左邊（我需要的）記買價，放右邊（我擁有的）記賣價。綠色是建議買的價，金色是建議賣的價。需要裝 Windows 中文 OCR。</p>
+<div class="table" tabindex="0"><table><thead><tr><th>按鍵</th><th>作用</th></tr></thead><tbody><tr><td>F6</td><td>開關炸墳識別，30 秒沒掃到列表會自動關</td></tr><tr><td>面板上點 ×</td><td>刪除重複或記錯的某一塊</td></tr><tr><td>面板上點「關閉」</td><td>這個島炸完了：清空記錄、收起面板、關掉識別</td></tr><tr><td>面板上點兩次「清空」</td><td>只清空記錄，識別繼續開著</td></tr><tr><td>F7</td><td>撤銷最近一條</td></tr><tr><td>F3</td><td>商人頁：開關自動算價</td></tr><tr><td>F4 或 Ctrl+V</td><td>商人頁：點開價格框後填入新價</td></tr><tr><td>F11</td><td>倒貨記價：框選識別範圍（窗口開著時有效）</td></tr><tr><td>F10</td><td>倒貨記價：手動讀一次（窗口開著時有效）</td></tr></tbody></table></div>
 <p>引爆順序參考 <a href="https://mobalytics.gg/poe-2/atlas-trees/fubgun-atlas-tree-strats">Fubgun 的大探險策略</a>：低孔遺物先傳出重點皇冠，7 孔以上留到最後。它只建議先後，不計算炸藥的距離和範圍。</p>
 </main></div>
 <div id="status" role="status" aria-live="polite"></div>
