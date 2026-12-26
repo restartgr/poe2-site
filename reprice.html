@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>改價：說明和風險 · 流放指南</title>
+<link rel="icon" href="icons/waystone.webp">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="fonts.css">
+<script>try { if (localStorage.lang === "hans") location.replace("hans/reprice.html" + location.search + location.hash) } catch {}</script>
+<script src="app.js" defer></script>
+</head>
+<body data-variants="" data-copy="複製" data-done="已複製" data-fail="請手動複製">
+<header class="top"><a class="brand" href="./">流放指南</a><nav class="tabs" aria-label="頁面"><a href="./">首頁</a><a href="regex.html">正則</a><a href="tool.html" aria-current="true">流放助手</a></nav><form action="./" role="search"><input name="q" type="search" placeholder="搜正則和小工具：祭祀、炸墳、改價…" aria-label="搜全站"></form><nav class="lang" aria-label="語言"><a href="reprice.html" data-lang="hant" lang="zh-Hant" aria-current="true">繁中</a><a href="hans/reprice.html" data-lang="hans" lang="zh-Hans">簡中</a></nav></header>
+<div class="layout"><nav class="side toc" aria-label="本頁目錄"><a href="#使用">使用</a><a href="#降价规则">降價規則</a><a href="#改价记录">改價記錄</a><a href="#设置">設置</a><a href="#风险">風險</a><a href="#测试">測試</a></nav><main class="prose"><h1 id="改价">改價</h1>
+<p><a href="tool.html">流放助手</a>的一部分，商人頁（離線交易）降價用。鼠標停在商品上就顯示新價，點開價格框按 Ctrl+V 填入，回車由你自己按。</p>
+<p>Windows 10 / 11 64 位，.NET Framework 4.8。在國際服繁中 PoE2、3840×2160 無邊框窗口下用過。標價靠 <code>~b/o 数字 通货</code> 識別，與客戶端語言無關；PoE1 沒有實測，也沒有接匯率。</p>
+<h2 id="使用">使用</h2>
+<p>啟動流放助手後：</p>
+<ol>
+<li>按 <strong>F3</strong> 打開自動算價，鼠標移到商品上，屏幕上方顯示 <code>63c → 56c</code>。</li>
+<li>點開價格框，按 <strong>Ctrl+V</strong> 或 <strong>F4</strong> 填入新價。</li>
+<li>核對後按回車，繼續下一件。全部改完再按 <strong>F3</strong> 關閉。</li>
+</ol>
+<p>F3、F4 隻在遊戲窗口裡生效。Ctrl+V 只在算出新價並點開商品後才接管，填之前會盡量核對框裡的舊數字，對不上就不填。讀到的是另一件商品（價格框沒打開）也不填。用 X 關掉價格框，或點了商品但框沒打開時，鼠標停到另一件商品上會自動繼續；沒有繼續就按一次 Esc 或 F3（換通貨的商品只能這樣）。30 秒沒碰到標了價的商品會自動關閉（點開了價格框的等 60 秒），沒標價的裝備不算。</p>
+<p>自動算價開著時炸墳識別暫停，關掉就恢復。</p>
+<h2 id="降价规则">降價規則</h2>
+<div class="table" tabindex="0"><table><thead><tr><th>現價</th><th>新價</th></tr></thead><tbody><tr><td>5d 及以上</td><td>減 1d</td></tr><tr><td>4d 及以下</td><td>按匯率換成 c，再減 10%</td></tr><tr><td>10c 及以上</td><td>減 10%，向下取整</td></tr><tr><td>2c 到 9c</td><td>減半，向上取整</td></tr><tr><td>2c 到 9c 的藍色（魔法）物品</td><td>當底材賣，只減 1c</td></tr><tr><td>1c</td><td>不再降，建議下架或賣商店</td></tr></tbody></table></div>
+<p>其他通貨標價不處理。換成 c 的商品要先手動把通貨改成混沌石、點一下數字欄，再按 Ctrl+V。</p>
+<h2 id="改价记录">改價記錄</h2>
+<p>每次填價都會記下這件的舊價和新價，下次再停到它上面時拿現價來對：</p>
+<ul>
+<li><strong>剛降過的不再填。</strong> 默認 1 小時內降過的會提示「20 分鐘前降過 63c 到 56c，這次不填」。確實要再降，按 F4 顯示新價，之後照常點開填入；價格框已經開著時按 F4 會直接填。</li>
+<li><strong>填了沒按回車的不算。</strong> 現價還是舊價，就當沒降過。</li>
+<li><strong>賣不動就加大折扣。</strong> 見下表。</li>
+</ul>
+<div class="table" tabindex="0"><table><thead><tr><th>第幾次降</th><th>10c 及以上、4d 及以下換成 c</th><th>5d 及以上</th></tr></thead><tbody><tr><td>第 1、2 次</td><td>減 10%</td><td>減 1d</td></tr><tr><td>第 3、4 次</td><td>減 20%</td><td>減 10%，至少 1d</td></tr><tr><td>第 5 次起</td><td>減 30%</td><td>減 15%，至少 1d</td></tr></tbody></table></div>
+<p>例如 100c 依次是 90、81、64、51、35。2c 到 9c 仍是減半（藍色物品減 1c），底價照樣有效。加大時提示裡會寫「第 3 次降，這次降 20%」。</p>
+<ul>
+<li><strong>隔滿 1 小時才算新的一次。</strong> 按 F4 連著降不會跳到更大的折扣。只數次數，不看掛了多久。</li>
+<li><strong>降多了提醒下架。</strong> 連續降了 5 次還在，會提示「已降 5 次（最初 100c），考慮下架或重新查價」。中途自己改過價或重新上架，次數從頭算。</li>
+</ul>
+<p>靠物品名字和詞綴認東西，兩件完全一樣的分不開。可堆疊的物品常有這種情況，只提示、不攔，也不加大折扣。</p>
+<p>記錄存在同目錄 <code>reprice-history.txt</code>，30 天沒動的自動刪掉，不會上傳。想全部忘掉就先退出程序，再刪這個文件。</p>
+<h2 id="设置">設置</h2>
+<p>編輯程序同目錄的 <code>config.txt</code>（第一次啟動自動生成，更新不會覆蓋），重啟後生效：是否啟用改價、提醒間隔、多久內算重複降價（<code>重复间隔</code>）、加大折扣的力度（<code>第3次折扣</code>、<code>第5次折扣</code>，寫 0 關掉）、降幾次提醒下架（<code>下架提醒</code>）、提示框字號和高度、按名字設底價（例如 <code>魔血=30d</code>）。</p>
+<p>匯率和炸墳用同一份「易刷」本機緩存，不聯網。要更新先在易刷刷新物價，再點托盤「刷新價格和匯率」。托盤「價格聯賽」選了別的聯賽，匯率也跟著變。</p>
+<p>出錯和操作記錄寫在同目錄 <code>log.txt</code>，裡面有商品名和價格，不會上傳。</p>
+<h2 id="风险">風險</h2>
+<p>它會模擬按鍵：自動複製是定時發 Ctrl+C（只讀物品信息），填價是敲數字。提交始終由玩家按回車，不移動鼠標、不批量改價。第三方宏不能保證沒有封號風險，請自行判斷。</p>
+<h2 id="测试">測試</h2>
+<p>規則用例在 RepriceTests.cs，隨主程序的 Tests.exe 一起跑。只覆蓋降價規則、改價記錄和設置文件，按鍵和價格框要在遊戲裡驗證。</p>
+</main></div>
+<div id="status" role="status" aria-live="polite"></div>
+</body>
+</html>

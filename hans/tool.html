@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>流放助手 · 流放指南</title>
+<link rel="icon" href="../icons/waystone.webp">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../fonts.css">
+<script src="../app.js" defer></script>
+</head>
+<body data-variants="" data-copy="复制" data-done="已复制" data-fail="请手动复制">
+<header class="top"><a class="brand" href="./">流放指南</a><nav class="tabs" aria-label="页面"><a href="./">首页</a><a href="regex.html">正则</a><a href="tool.html" aria-current="true">流放助手</a></nav><form action="./" role="search"><input name="q" type="search" placeholder="搜正则和小工具：祭祀、炸坟、改价…" aria-label="搜全站"></form><nav class="lang" aria-label="语言"><a href="../tool.html" data-lang="hant" lang="zh-Hant">繁中</a><a href="tool.html" data-lang="hans" lang="zh-Hans" aria-current="true">简中</a></nav></header>
+<div class="layout plain"><main class="prose"><h1>流放助手（Windows 小工具）</h1><p><strong>炸坟</strong>　看大炸坟岛的遗物时，自动识别「符形组合」列表，标出皇冠符文，并给出整岛的引爆顺序。只截屏识别，不读内存。</p>
+<p><strong>改价</strong>　商人页降价用：鼠标停在商品上显示新价，点开后填入，回车由你自己按。会模拟按键，使用前请看<a href="reprice.html">说明和风险</a>。</p>
+<p><strong>传言速查</strong>　双击托盘图标打开，搜传言就知道是什么岛，还能勾选数炸坟岛。</p>
+<p><strong>安装</strong>　从<a href="https://github.com/restartgr/poe2-sailing/releases/latest">公开发布页</a>下载 zip，解压到固定文件夹，双击 <code>Liufang.exe</code>（v1.0 之前的旧包是 <code>Sailing.exe</code>，只有炸坟）。以后自动更新。</p>
+<p><strong>要求</strong>　国际服繁体中文客户端，3840×2160，建议无边框窗口，64 位 Windows 10 1703 以上或 Windows 11。其他分辨率暂不支持。</p>
+<p><strong>炸坟用法</strong>　走到遗物旁边打开列表，停约一秒等提示出现，再去下一块。全部看完按 F8。</p>
+<div class="table" tabindex="0"><table><thead><tr><th>按键</th><th>作用</th></tr></thead><tbody><tr><td>F8</td><td>显示或收起整岛引爆顺序：金色先炸，蓝色最后炸，每张卡片配当时的小地图</td></tr><tr><td>F7</td><td>撤销最近一条</td></tr><tr><td>F9</td><td>清空，换下一个岛</td></tr><tr><td>点 × 两次</td><td>在 F8 面板上删除记错的某一块</td></tr><tr><td>F3</td><td>商人页：开关自动算价</td></tr><tr><td>F4 或 Ctrl+V</td><td>商人页：点开价格框后填入新价</td></tr></tbody></table></div>
+<p>引爆顺序参考 <a href="https://mobalytics.gg/poe-2/atlas-trees/fubgun-atlas-tree-strats">Fubgun 的大探险策略</a>：低孔遗物先传出重点皇冠，7 孔以上留到最后。它只建议先后，不计算炸药的距离和范围。</p>
+</main></div>
+<div id="status" role="status" aria-live="polite"></div>
+</body>
+</html>
