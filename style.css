@@ -105,6 +105,10 @@ code { font-family: Consolas, "Cascadia Mono", "Microsoft JhengHei", monospace; 
 .entries a:hover { background: #1f1712; border-color: var(--gold); }
 .entries img { flex: none; object-fit: contain; }
 .entries strong { display: block; font: 700 1.3rem/1.4 var(--serif); color: var(--gold); }
+.entries.tool { margin-bottom: 1.1rem; }
+.tool a { padding: .7rem 1.1rem; font-size: .92rem; line-height: 1.6; }
+.tool strong { font-size: 1.15rem; }
+.tool b { flex: none; margin-left: auto; color: var(--gold); }
 .topics { columns: 24rem 2; column-gap: 1.1rem; }
 .topic { break-inside: avoid; margin-bottom: 1.1rem; padding: 1rem 1.25rem 1.1rem; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
 .home .topic h3 { margin: 0 0 .5rem; }
