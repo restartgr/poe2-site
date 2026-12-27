@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>無盡深淵怎麼刷 · 流放指南</title>
+<link rel="icon" href="icons/waystone.webp">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="fonts.css">
+<script>try { if (localStorage.lang === "hans") location.replace("hans/s1-abyss.html" + location.search + location.hash) } catch {}</script>
+<script src="app.js" defer></script>
+</head>
+<body data-variants="" data-copy="複製" data-done="已複製" data-fail="請手動複製">
+<header class="top"><a class="brand" href="./">流放指南</a><nav class="tabs" aria-label="頁面"><a href="./" aria-current="true">首頁</a><a href="regex.html">正則</a><a href="tool.html">流放助手</a></nav><form action="./" role="search"><input name="q" type="search" placeholder="搜正則和小工具：祭祀、炸墳、改價…" aria-label="搜全站"></form><nav class="lang" aria-label="語言"><a href="s1-abyss.html" data-lang="hant" lang="zh-Hant" aria-current="true">繁中</a><a href="hans/s1-abyss.html" data-lang="hans" lang="zh-Hans">簡中</a></nav></header>
+<div class="layout"><nav class="side toc" aria-label="本頁目錄"><a href="#进图前">進圖前</a><a href="#打法">打法</a><a href="#水井之心">水井之心</a><a href="#骷髅马克">骷髏馬克</a><a href="#留意">留意</a></nav><main class="prose"><h1 id="无尽深渊怎么刷">無盡深淵怎麼刷</h1>
+<p>來源：<a href="https://devilcatpoe.com/leagues/abyss-juicy-1-0">惡魔貓 · 1.0 深淵手把手攻略</a>（1.0，2026-12-27 更新）、<a href="https://www.youtube.com/watch?v=WxV3es2zUY4">配套視頻</a>。價格是作者 12/26 的國際服行情，動手前重查。標「核對」的是整理者按 <a href="https://poe2db.tw/tw/Abyss">PoE2DB</a> 補的。</p>
+<p><strong>一句話</strong>　收益幾乎都在無盡深淵，地表掉得很少。碑牌先堆前往無盡深淵的機率，勢力選烏拉曼，等它分身再打。</p>
+<h2 id="进图前">進圖前</h2>
+<p><strong>換界石</strong></p>
+<div class="table" tabindex="0"><table><thead><tr><th>用途</th><th>條件</th></tr></thead><tbody><tr><td>作者自用，整倉常常只過三張</td><td>怪物效用 25% 以上，物品稀有度 40%</td></tr><tr><td>寬鬆版</td><td>怪物效用 25%，物品稀有度 25%</td></tr></tbody></table></div>
+<p><strong>碑牌</strong>　自己刷按這個順序挑，沒亮的繼續點金、富豪、崇高：</p>
+<div class="table" tabindex="0"><table><thead><tr><th>詞綴</th><th>作用與行情</th></tr></thead><tbody><tr><td>前往無盡深淵機率 10–20%</td><td>最重要，單條約 25–30C</td></tr><tr><td>稀有怪物效用、地圖額外變動詞綴</td><td>作者說最貴，十幾 D 起。他沒寫是單條還是組合價</td></tr><tr><td>深淵詞綴機率、褻瀆通貨掉落機率</td><td>無盡深淵裡吃得到，約 4C 起</td></tr><tr><td>每關一個坑洞加怪物效用</td><td>單塊上限 100%，有一塊就夠</td></tr><tr><td>深淵額外稀有怪</td><td>只加地表的怪，進不了無盡深淵，約 3C</td></tr></tbody></table></div>
+<ul>
+<li><strong>機率是乘算</strong>　基礎 10% 時，「增加 100%」只到 20%，要堆很高才穩定。已經穩定能下去，再把碑牌換成深淵效用。</li>
+<li><strong>先查價再用</strong>　自己不打深淵，就把帶前往無盡深淵的碑牌賣掉。整理者 12/26 查到的最低掛單是 33C–1D。</li>
+</ul>
+<div class="block"><pre tabindex="0"><code>&quot;深淵碑牌&quot; &quot;效用|額外變動詞綴|外盜|無盡深淵|褻瀆通貨|已關閉|深淵詞綴|道(額外)?深淵|隻額外稀有|傳奇怪物會擁有&quot;</code></pre><button type="button" class="copy">複製</button></div><p>這條改自作者的<a href="https://devilcatpoe.com/leagues/tablet-regex-1-0">正則頁</a>：把匹配不到的「奇額」換成「傳奇怪物會擁有」，補上會漏掉的「4道額外深淵」。它設得很寬，只適合自己刷。賣貨用<a href="https://restartgr.github.io/poe2-site/regex.html">搜索正則頁</a>深淵卡片裡的「高價」。</p>
+<p><strong>輿圖天賦</strong></p>
+<div class="table" tabindex="0"><table><thead><tr><th>節點</th><th>效果</th></tr></thead><tbody><tr><td>力量平衡</td><td>指定深淵勢力，選烏拉曼</td></tr><tr><td>接近地表</td><td>換界石的變動詞綴也作用於無盡深淵，所以換界石要挑好的。核對：深淵碑牌還會額外增加里面的深淵詞綴機率和怪物群大小</td></tr><tr><td>坑洞之主</td><td>每關一個坑洞加 10% 深淵怪物效用，最多 1000%，可與碑牌疊加</td></tr><tr><td>邪惡軍備</td><td>深淵怪掉的 T5 稀有裝備加一條褻瀆詞，10% 機率加兩條</td></tr></tbody></table></div>
+<p>天賦沒點滿時，每次擊殺深淵頭目可得 3 點輿圖天賦。</p>
+<p><strong>大師</strong>　三塊碑牌都是四條好詞，選賈多，「殘缺譯本」隨機增加碑牌詞綴效果 0–40%。碑牌普通，選多里亞尼，直接放大地圖詞綴。</p>
+<h2 id="打法">打法</h2>
+<ol>
+<li>沿裂縫殺怪，把裂縫都關上，再殺完坑洞湧出的怪，就算完成一個深淵。地表不用細清。</li>
+<li>右上角顯示完成所有深淵再離開。入口通常開在最後一個坑洞。</li>
+<li>進無盡深淵後清乾淨，路上的怪偶爾也掉光明之兆。</li>
+<li>最後的烏拉曼軍團別秒掉，等它分成三隻再打，每隻都有較高機率掉預兆。召喚流先用指揮鍵把召喚物拉開。</li>
+<li>黑霧裡的怪拉出來再打。</li>
+<li>打完用「重返地表」出圖，比按 F2 快約 3 秒。</li>
+</ol>
+<p><strong>為什麼不選阿姆那姆</strong>　以前黑霧怪只要拉到霧外擊殺，就保證有預兆。1.0 改成機率掉落，作者因此改選烏拉曼。牢E 的路線仍選阿姆那姆，兩邊都沒有給出同成本的掉率對比。</p>
+<p><strong>想再加碼</strong>　把宏偉之鏡放到深淵旁，疊 200% 譫妄。</p>
+<div class="table" tabindex="0"><table><thead><tr><th>掉落</th><th>12/26 行情</th></tr></thead><tbody><tr><td>光明之兆</td><td>14–15D，極難掉</td></tr><tr><td>深淵迴響之兆</td><td>約 2.4D</td></tr><tr><td>左旋死靈術之兆</td><td>約 65E</td></tr></tbody></table></div>
+<p>作者的手感是十幾個深淵迴響之兆才配兩三個光明之兆，不是統計過的掉率。</p>
+<h2 id="水井之心">水井之心</h2>
+<p>流亡者在深淵附近死後，可能變成巫妖重生，變了的必掉水井之心。死後沒掉東西，就等它重生。想多遇到，碑牌挑流亡者相關的詞。</p>
+<ul>
+<li>珠寶有兩前綴、兩後綴，都是褻瀆詞。<strong>額外傷害只在前綴</strong>。核對：火、冰、電 9–15%，混沌 7–13%。</li>
+<li>作者的經驗是第一次揭露必是前綴，第二、三次通常是後綴，最後一次才又有機會開額外傷害。</li>
+<li>可以用深淵迴響之兆重骰，開到額外傷害就收。現在價格比開季低很多，重骰容易虧。</li>
+</ul>
+<h2 id="骷髅马克">骷髏馬克</h2>
+<p>無盡深淵的深淵頭目會給骷髏馬克的邀請，拿到靈魂之井開打。開打前選一位領主，作者都選烏拉曼。儘量一口氣秒掉。</p>
+<div class="table" tabindex="0"><table><thead><tr><th>項目</th><th>12/26 行情</th></tr></thead><tbody><tr><td>邀請成本</td><td>3–3.3D</td></tr><tr><td>古老的顎骨</td><td>約 5.6D，賺</td></tr><tr><td>古老的鎖骨</td><td>約 2.4D，小虧</td></tr><tr><td>古老的肋骨</td><td>原文只說小虧，沒給價格</td></tr></tbody></table></div>
+<p>作者說每次必掉一個骨頭，三種約各三分之一。整理者估算：肋骨按鎖骨的價算，平均一次約 3.5D，只比邀請貴一點。<strong>不算大獎就接近保本</strong>，賺頭靠主宰之觸，他一顆汙染壞的賣了 40D，但沒給出貨率。想穩就直接賣邀請。</p>
+<h2 id="留意">留意</h2>
+<ul>
+<li><strong>藏身處獎勵</strong>　有人回報在這些 1.0 新圖領不到：樓中樓、修道院、赤貧居所、歌舞廳、腐敗之地、城市公園、碼頭、群集聚落。也有人說能領，結論未定。</li>
+<li><strong>通道沒開</strong>　換界石寫明能通往深淵頭目，作者仍遇過一次沒開。他猜和賈多「突發任務」換圖有關，沒有證實。重要的圖先別用這個天賦。</li>
+<li><strong>超凡肢體</strong>　「突發任務」可能開到停屍間，能改造肢體。角色一死就全部消失，站穩了再裝。</li>
+</ul>
+<p><a href="./">返回攻略目錄</a></p>
+</main></div>
+<div id="status" role="status" aria-live="polite"></div>
+</body>
+</html>
