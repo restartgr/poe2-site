@@ -144,6 +144,20 @@ function drawMine(card) {
     row.querySelector('code').textContent = item.r;
     for (const b of row.querySelectorAll('button')) b.setAttribute('aria-label', `${b.textContent}：${name} ${label}`);
     row.querySelector('.edit').onclick = () => openForm(card, i);
+    // 点一下变成「确定？」，再点才删；移开或过几秒就还原
+    const del = row.querySelector('.del'), word = del.textContent, aria = del.getAttribute('aria-label');
+    const reset = () => { del.textContent = word; del.setAttribute('aria-label', aria); del.classList.remove('sure'); };
+    del.onblur = reset;
+    del.onclick = () => {
+      if (del.classList.contains('sure')) {
+        if (save({ ...mine, [key]: mine[key].filter((_, k) => k !== i) })) { drawMine(card); search(); card.querySelector('.add').focus(); } else reset();
+        return;
+      }
+      del.textContent = del.dataset.sure;
+      del.setAttribute('aria-label', del.dataset.sure + aria);
+      del.classList.add('sure');
+      setTimeout(reset, 4000);
+    };
     return row;
   }));
 }
